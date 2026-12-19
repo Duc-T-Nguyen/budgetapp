@@ -1,0 +1,10 @@
+/Users/duct.nguyen/budgetapp/target/debug/deps/objc2_encode-2b92d9e6c0cdde46.d: /Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/lib.rs /Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/encoding.rs /Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/encoding_box.rs /Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/helper.rs /Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/parse.rs /Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/static_str.rs
+
+/Users/duct.nguyen/budgetapp/target/debug/deps/libobjc2_encode-2b92d9e6c0cdde46.rmeta: /Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/lib.rs /Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/encoding.rs /Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/encoding_box.rs /Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/helper.rs /Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/parse.rs /Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/static_str.rs
+
+/Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/lib.rs:
+/Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/encoding.rs:
+/Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/encoding_box.rs:
+/Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/helper.rs:
+/Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/parse.rs:
+/Users/duct.nguyen/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/objc2-encode-3.0.0/src/static_str.rs:

@@ -10,6 +10,9 @@
 - annual reports with savings rate
 - saved memory on JSON file
 
+## What each file does: 
+- 
+
 ## Memory:
 - data is aved at: ~/Library/Application Support/budget_app/data.json
 
