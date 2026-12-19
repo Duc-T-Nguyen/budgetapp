@@ -1,15 +1,15 @@
 mod app;
-mod data;
+mod layout;
 mod ui;
 
 use app::BudgetApp;
 
 fn main() -> eframe::Result<()> {
     let options = eframe::NativeOptions {
-            viewport: egui::ViewportBuilder::default()
-                .with_title("Budget Tracker App")
-                .with_inner_size([1100.0, 700.0])
-                .with_min_inner_size([800.0, 500.0]),
+        viewport: egui::ViewportBuilder::default()
+            .with_title("Budget Tracker App")
+            .with_inner_size([1160.0, 740.0])
+            .with_min_inner_size([540.0, 480.0]),
         ..Default::default()
     };
 
@@ -18,5 +18,4 @@ fn main() -> eframe::Result<()> {
         options,
         Box::new(|cc| Box::new(BudgetApp::new(cc))),
     )
-    
 }

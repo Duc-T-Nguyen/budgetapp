@@ -1,0 +1,16 @@
+[package]
+name = "budget_desktop"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "budget_app"
+path = "src/main.rs"
+
+[dependencies]
+budget_core = { path = "../budget_core" }
+chrono.workspace = true
+eframe.workspace = true
+egui.workspace = true
+serde.workspace = true
+serde_json.workspace = true
